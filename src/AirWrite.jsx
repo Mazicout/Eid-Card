@@ -428,13 +428,13 @@ export default function AirWrite() {
               fontSize: "clamp(52px, 14vw, 80px)", fontWeight: 200, letterSpacing: "-4px",
               color: "#fff", lineHeight: 1, marginBottom: "12px",
             }}>
-              air<span style={{ fontWeight: 700 }}>write</span>
+              E.<span style={{ fontWeight: 700 }}>Mubarak</span>
             </div>
             <div style={{
               fontSize: "11px", letterSpacing: "8px", textTransform: "uppercase",
               color: "rgba(255,255,255,0.3)", fontWeight: 300,
             }}>
-              draw · recognize · feel
+              write · share · celebrate
             </div>
           </div>
 
@@ -523,7 +523,7 @@ export default function AirWrite() {
           </button>
 
           <div style={{ fontSize: "24px", fontWeight: 200, marginBottom: "32px", letterSpacing: "-1px" }}>
-            air<span style={{ fontWeight: 700 }}>write</span>
+            E.<span style={{ fontWeight: 700 }}>Mubarak</span>
           </div>
 
           <div style={{ background: "#fff", borderRadius: "8px", padding: "12px", marginBottom: "24px" }}>
